@@ -165,6 +165,7 @@ My undergraduate and honours degrees were in both Philosophy and Computer Scienc
 
 ## Keynotes and invited talks
 
+1. Barr, P., Olujobi, T., Courtinat, M., jenx, d., Maïwen, R., and Eyler A. "Games by creators trained in art schools and/or games by game designers." Panel at F(R)ICTION: Art and Games (8th ELEKTRA Biennial). Arsenal Contemporary Art. Montréal, Canada. 17 October 2026. 
 1. Barr, P. Playing the Variation Game: or, How I Learned to Stop Worrying and Love Game Design. DMA Lecture Series, UCLA.  28 April 2026.
 1. Barr, P. Playing the Variation Game. Universidade Lusófona, Lisbon. 22 October 2025.
 1. Barr, P. Playing the Variation Game. Lucerne School of Design, Film and Art​. 3 October 2025.
@@ -526,7 +527,7 @@ My full portfolio of research-creation, including links to notable publicity and
 
 # Exhibitions and festivals
 
-1. F(R)ICTIONS (ELEKTRA Biennale). Arsenale. Montréal, Canada. 15 October – 15 November 2026. <https://www.elektramontreal.ca/en/activite/exhibition-friction-art-games> (Featured It is as if you were on phone)
+1. F(R)ICTION: Art and Games (8th ELEKTRA Biennial). Arsenal Contemporary Art. Montréal, Canada. 15 October–15 November 2026. <https://www.elektramontreal.ca/en/activite/exhibition-friction-art-games> (Featured It is as if you were on phone)
 1. The Zium Railway. Online/Digital. 2026. <https://thezium.art/#lb-railway> (Featured Base Man)
 1. LUDODROME. Agora du Coeur des sciences, UQAM. Montreal, Canada. 12 September 2026. <https://milieux.concordia.ca/event/ludodrome/> (Featured As Slow As Possible)
 1. CGSA Demos. Canadian Game Studies Association. Concordia University, Montreal, Canada. 11–14 June 2026. <https://gamestudies.ca/conference-conference/> (Featured As Slow As Possible)
