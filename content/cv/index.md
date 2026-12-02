@@ -527,7 +527,9 @@ My full portfolio of research-creation, including links to notable publicity and
 
 # Exhibitions and festivals
 
+1. LUDODROME x Grosjoueurs. Ausgang Plaza. Montréal, Canada. 12 November 2026. <https://www.grosjoueurs.com/activite/ludodrome-grosjoueurs-2026> (Featured As Slow As Possible)
 1. F(R)ICTION: Art and Games (8th ELEKTRA Biennial). Arsenal Contemporary Art. Montréal, Canada. 15 October–15 November 2026. <https://www.elektramontreal.ca/en/activite/exhibition-friction-art-games> (Featured It is as if you were on phone)
+1. Cartes à jouer. Musée Suisse du Jeu. La Tour-de-Peilz, Switzerland. 21 August 2026–4 July 2027. <https://museedujeu.ch/exposition/cartes-a-jouer/> (Featured Artot)
 1. The Zium Railway. Online/Digital. 2026. <https://thezium.art/#lb-railway> (Featured Base Man)
 1. LUDODROME. Agora du Coeur des sciences, UQAM. Montreal, Canada. 12 September 2026. <https://milieux.concordia.ca/event/ludodrome/> (Featured As Slow As Possible)
 1. CGSA Demos. Canadian Game Studies Association. Concordia University, Montreal, Canada. 11–14 June 2026. <https://gamestudies.ca/conference-conference/> (Featured As Slow As Possible)
